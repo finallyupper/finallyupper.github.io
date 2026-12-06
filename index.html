@@ -2,317 +2,273 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta name="description" content="Academic homepage of Yoojin Oh">
   <meta name="author" content="Yoojin Oh">
   <title>Yoojin Oh</title>
+
   <link rel="icon" href="images/favicon/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="images/favicon/favicon.svg">
   <link rel="apple-touch-icon" href="images/favicon/apple-touch-icon.png">
+
+  <!-- Bootstrap & MDB -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha256-+IZRbz1B6ee9mUx/ejmonK+ulIP5A5bLDd6v6NHqXnI=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha256-5eIC48iZUHmSlSUz9XtjRyK2mzQkHScZY1WdMaoz74E=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css" integrity="sha256-1oz1+rx2BF/9OiBUPSh1NEUwyUECNU5O70RoKnClGNs=" crossorigin="anonymous">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700&amp;display=swap">
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/theme.js"></script>
 </head>
-<body>
-  <main class="container">
-    <header class="header">
-      <div class="profile-photo">
-        <img src="images/profile_v2.jpg" alt="Yoojin Oh">
-      </div>
-      <div class="main-description">
-        <h1>Yoojin Oh</h1>
-        <p>Graduate student at KAIST</p>
-        <p>KAIST AI</p>
-        <p><a class="email" href="mailto:yoojin.oh@kaist.ac.kr">yoojin.oh [AT] kaist.ac.kr</a></p>
-        <div class="social-links" aria-label="Social links">
-          <a href="mailto:yoojin.oh@kaist.ac.kr" aria-label="Email" title="Email">@</a>
-          <a href="https://scholar.google.com/citations?user=wV93bjQAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">G</a>
-          <a href="https://github.com/finallyupper/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">GH</a>
-          <a href="https://www.linkedin.com/in/yoojin-oh-228991262/?locale=en" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">in</a>
+<body class="fixed-top-nav">
+  <header>
+    <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+      <div class="container">
+        <button class="navbar-toggler collapsed ml-auto" type="button" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar top-bar"></span>
+          <span class="icon-bar middle-bar"></span>
+          <span class="icon-bar bottom-bar"></span>
+        </button>
+        <div class="collapse navbar-collapse text-right" id="navbarNav">
+          <ul class="navbar-nav ml-auto flex-nowrap">
+            <li class="nav-item active">
+              <a class="nav-link" href="./">About<span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="publications/">Publications</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="background/">Background</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="assets/CV_Yoojin_Oh_261206_KAIST_AI.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+            </li>
+            <li class="toggle-container">
+              <button id="light-toggle" type="button" title="Change theme" aria-label="Change theme">
+                <i class="fa-solid fa-circle-half-stroke" id="light-toggle-system"></i>
+                <i class="fa-solid fa-moon" id="light-toggle-dark"></i>
+                <i class="fa-solid fa-sun" id="light-toggle-light"></i>
+              </button>
+            </li>
+          </ul>
         </div>
       </div>
-    </header>
-
-    <div class="navbar-spacer" aria-hidden="true"></div>
-    <nav class="navbar" aria-label="Primary navigation">
-      <div class="nav-inner">
-        <a href="#about">About</a>
-        <a href="#news">News</a>
-        <a href="#publications">Publications</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#honors">Honors</a>
-      </div>
     </nav>
+  </header>
 
-    <section class="docs-section" id="about">
-      <h2>About</h2>
-      <p>
-        Hi! I'm an M.S. student at <a href="https://gsai.kaist.ac.kr/">KAIST AI</a>, advised by
-        <a href="https://scholar.google.com/citations?user=HNMjoNEAAAAJ">Prof. Jong Chul Ye</a>.
-        I earned my B.S. in Artificial Intelligence from <a href="https://www.ewha.ac.kr/ewhaen/index.do">Ewha Womans University</a> in February 2026 (Summa Cum Laude),
-        where I was fortunate to be advised by
-        <a href="https://scholar.google.com/citations?user=VJgEpXEAAAAJ&amp;hl=en">Prof. Junhyug Noh</a> throughout my undergraduate research.
-      </p>
-      <p>
-        My research lies at the intersection of generative modeling and robotics. I am interested in making robot foundation models faster and smaller for real-time deployment, with the ultimate goal of building robots that can work alongside people in everyday life.
-      </p>
-    </section>
+  <div class="container mt-5" role="main">
+    <div class="post">
+      <header class="post-header">
+        <h1 class="post-title"><span class="">Yoojin</span> Oh</h1>
+        <!-- <p class="desc">Graduate Student @ <a href="https://gsai.kaist.ac.kr/">KAIST AI</a></p> -->
+      </header>
 
-    <section class="docs-section" id="news">
-      <h2>News</h2>
-      <div class="news-item">
-        <time datetime="2026-11">[2026.11]</time>
-        <span>Our paper <a href="https://arxiv.org/abs/2611.30534" target="_blank" rel="noopener noreferrer">DelayOPSD</a> was released on arXiv.</span>
-      </div>
-      <div class="news-item">
-        <time datetime="2026-10">[2026.10]</time>
-        <span>Our paper <a href="https://arxiv.org/abs/2610.02832" target="_blank" rel="noopener noreferrer">FastOPD</a> was released on arXiv.</span>
-      </div>
-      <div class="news-item">
-        <time datetime="2026-03">[2026.03]</time>
-        <span>I started my M.S. at the <a href="https://gsai.kaist.ac.kr/">KAIST Graduate School of AI</a> (Advisor: <a href="https://scholar.google.com/citations?user=HNMjoNEAAAAJ">Prof. Jong Chul Ye</a>).</span>
-      </div>
-      <div class="news-item">
-        <time datetime="2025-07">[2025.07]</time>
-        <span>Our paper <a href="https://finallyupper.github.io/beyond-softmax/">Beyond Softmax</a> was accepted to <strong>BMVC 2025</strong>.</span>
-      </div>
-      <div class="news-item">
-        <time datetime="2025-06">[2025.06]</time>
-        <span>Our paper <a href="https://arxiv.org/abs/2510.14634" target="_blank" rel="noopener noreferrer">SteeringTTA</a> was accepted to the <strong>ICML 2025 PUT Workshop</strong>.</span>
-      </div>
-    </section>
-
-    <section class="docs-section" id="publications">
-      <h2>Publications</h2>
-      <p class="section-note"><sup>*</sup> Equal contribution</p>
-      <div class="tab-nav" role="tablist" aria-label="Publication filters">
-        <button class="button active" type="button" role="tab" aria-selected="true" aria-controls="papers-selected" data-tab="papers-selected">Selected</button>
-        <button class="button" type="button" role="tab" aria-selected="false" aria-controls="papers-all" data-tab="papers-all">All</button>
-      </div>
-
-      <div class="tab-pane active" id="papers-selected" role="tabpanel">
-        <article class="paper publication-paper">
-          <a class="paper-teaser" href="https://fastopd.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Open the FastOPD project website">
-            <img src="images/publications/teaser_fastopd.png" width="1534" height="530" loading="lazy" alt="Comparison between DiffusionOPD, which queries the teacher at every denoising step, and FastOPD, which queries it at a single state reached by a flow-map jump">
-          </a>
-          <div class="paper-details">
-            <p class="title"><strong>FastOPD: On-Policy Distillation for Lightweight VLA Deployment</strong></p>
-            <p class="authors"><strong><u>Yoojin Oh</u><sup>*</sup></strong>, Jeongsol Kim<sup>*</sup>, Yeonwoo Seo, Jangho Park, Seonghyun Jin, Sunwoo Park, Youngmin Kim, Youngjun Jun, Kyumin Choi, Jong Chul Ye</p>
-            <p class="venue"><em>arXiv preprint, 2026</em></p>
-            <div class="paper-buttons">
-              <a class="button" href="https://arxiv.org/abs/2610.02832" target="_blank" rel="noopener noreferrer">Arxiv</a>
-              <a class="button" href="https://fastopd.github.io/" target="_blank" rel="noopener noreferrer">Website</a>
+      <article>
+        <div class="profile float-right">
+          <figure>
+            <div class="profile-img z-depth-1 rounded">
+              <img src="images/profile_v2.jpg" alt="Yoojin Oh" loading="eager">
             </div>
+          </figure>
+        </div>
+
+        <div class="clearfix">
+          <p>
+            Hi! I am Yoojin Oh, a first-year Master's student at KAIST AI's <a href="https://bispl-website.github.io/" target="_blank" rel="noopener noreferrer">BISPL lab</a>, advised by
+            <a href="https://scholar.google.com/citations?user=HNMjoNEAAAAJ" target="_blank" rel="noopener noreferrer">Prof. Jong Chul Ye</a>.
+            I received my B.S. in Artificial Intelligence from <a href="https://www.ewha.ac.kr/ewhaen/index.do" target="_blank" rel="noopener noreferrer">Ewha Womans University</a> (Summa Cum Laude),
+            where I was fortunate to be advised by <a href="https://scholar.google.com/citations?user=VJgEpXEAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Prof. Junhyug Noh</a>.
+          </p>
+
+          <h2 id="research-interests">Research Interests</h2>
+          <p>
+            My research lies at the intersection of <strong>generative modeling</strong> and <strong>robotics</strong>.
+            I am interested in making robot foundation models faster and smaller for real-time deployment, with the ultimate goal of building robots that can work alongside people in everyday life.
+          </p>
+          <p>
+            I enjoy mathematical thinking and can spend hours on a single hard problem.
+            I hope to do research that matters outside the lab, and maybe even changes how we think about a problem.
+          </p>
+          <p>
+            <em>I'm always happy to chat about research. Feel&nbsp;free&nbsp;to&nbsp;reach&nbsp;out&nbsp;<a href="mailto:yoojin.oh@kaist.ac.kr">here</a>!</em>&nbsp;<span class="emoji" aria-hidden="true">😊</span>
+          </p>
+        </div>
+
+        <!-- News -->
+        <h2>News</h2>
+        <div class="news">
+          <div class="table-responsive" style="max-height: 60vw">
+            <table class="table table-sm table-borderless">
+              <tr>
+                <th scope="row" style="width: 20%">Dec 2026</th>
+                <td>Our paper <a href="https://arxiv.org/abs/2612.05023" target="_blank" rel="noopener noreferrer">Learning Reusable Actions from Demonstrations via Sparse Coding</a> was released on arXiv.</td>
+              </tr>
+              <tr>
+                <th scope="row" style="width: 20%">Nov 2026</th>
+                <td>Our paper <a href="https://arxiv.org/abs/2611.30534" target="_blank" rel="noopener noreferrer">DelayOPSD</a> was released on arXiv.</td>
+              </tr>
+              <tr>
+                <th scope="row" style="width: 20%">Oct 2026</th>
+                <td>Our paper <a href="https://arxiv.org/abs/2610.02832" target="_blank" rel="noopener noreferrer">FastOPD</a> was released on arXiv.</td>
+              </tr>
+              <tr>
+                <th scope="row" style="width: 20%">Mar 2026</th>
+                <td>I started my M.S. at the <a href="https://gsai.kaist.ac.kr/">KAIST Graduate School of AI</a> (Advisor: <a href="https://scholar.google.com/citations?user=HNMjoNEAAAAJ">Prof. Jong Chul Ye</a>).</td>
+              </tr>
+              <tr>
+                <th scope="row" style="width: 20%">Jul 2025</th>
+                <td>Our paper <a href="beyond-softmax/">Beyond Softmax</a> was accepted to <strong>BMVC 2025</strong>.</td>
+              </tr>
+              <tr>
+                <th scope="row" style="width: 20%">Jun 2025</th>
+                <td>Our paper <a href="https://arxiv.org/abs/2510.14634" target="_blank" rel="noopener noreferrer">SteeringTTA</a> was accepted to the <strong>ICML 2025 PUT Workshop</strong>.</td>
+              </tr>
+            </table>
           </div>
-        </article>
+        </div>
 
-        <article class="paper publication-paper">
-          <a class="paper-teaser" href="https://github.com/present091/DelayOPSD" target="_blank" rel="noopener noreferrer" aria-label="Open the DelayOPSD code repository on GitHub">
-            <img src="images/publications/teaser_delayopsd.png" width="1376" height="794" loading="lazy" alt="Real-robot rollouts and LIBERO results comparing synchronous execution, asynchronous execution, and DelayOPSD in accuracy, speed, and smoothness">
-          </a>
-          <div class="paper-details">
-            <p class="title"><strong>DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies</strong></p>
-            <p class="authors">Hyeonjae Kim<sup>*</sup>, Jeongsol Kim<sup>*</sup>, Sunwoo Park, Chanyu Moon, <strong><u>Yoojin Oh</u></strong>, Youngjun Jun, Kyumin Choi, Jong Chul Ye</p>
-            <p class="venue"><em>arXiv preprint, 2026</em></p>
-            <div class="paper-buttons">
-              <a class="button" href="https://arxiv.org/abs/2611.30534" target="_blank" rel="noopener noreferrer">Arxiv</a>
-              <a class="button" href="https://github.com/present091/DelayOPSD" target="_blank" rel="noopener noreferrer">Code</a>
-            </div>
+        <!-- Selected papers -->
+        <h2><a href="publications/" style="color: inherit">Selected Publications</a></h2>
+        <div class="publications">
+          <ol class="bibliography">
+            <li>
+              <div class="row">
+                <div class="col col-sm-2 abbr">
+                  <figure>
+                    <img src="images/publications/teaser_fastopd.png" class="preview z-depth-1 rounded" width="1534" height="530" alt="FastOPD overview" data-zoomable loading="lazy">
+                  </figure>
+                </div>
+                <div id="oh2026fastopd" class="col-sm-8">
+                  <div class="title">FastOPD: On-Policy Distillation for Lightweight VLA Deployment</div>
+                  <div class="author">
+                    <em>Yoojin Oh<sup>*</sup></em>, Jeongsol Kim<sup>*</sup>, Yeonwoo Seo, and
+                    <span class="more-authors" role="button" tabindex="0" title="click to view 7 more authors" data-authors="Jangho Park, Seonghyun Jin, Sunwoo Park, Youngmin Kim, Youngjun Jun, Kyumin Choi, Jong Chul Ye">7 more authors</span>
+                  </div>
+                  <div class="periodical"><em>Under review</em>, 2026</div>
+                  <div class="links">
+                    <a href="https://arxiv.org/abs/2610.02832" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">arXiv</a>
+                    <a href="https://fastopd.github.io/" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Website</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="row">
+                <div class="col col-sm-2 abbr">
+                  <figure>
+                    <img src="images/publications/teaser_sparsecoding.png" class="preview z-depth-1 rounded" width="1095" height="335" alt="Overview of learning reusable action adapters with sparse coding" data-zoomable loading="lazy">
+                  </figure>
+                </div>
+                <div id="seo2026sparse" class="col-sm-8">
+                  <div class="title">Learning Reusable Actions from Demonstrations via Sparse Coding</div>
+                  <div class="author">
+                    Yeonwoo Seo<sup>*</sup>, Jeongsol Kim<sup>*</sup>, <em>Yoojin Oh</em>, and
+                    <span class="more-authors" role="button" tabindex="0" title="click to view 1 more author" data-authors="Jong Chul Ye">1 more author</span>
+                  </div>
+                  <div class="periodical"><em>Under review</em>, 2026</div>
+                  <div class="links">
+                    <a href="https://arxiv.org/abs/2612.05023" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">arXiv</a>
+                    <a href="https://yws0322.github.io/reusable-actions/" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Website</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="row">
+                <div class="col col-sm-2 abbr">
+                  <figure>
+                    <img src="images/publications/teaser_delayopsd.png" class="preview z-depth-1 rounded" width="1376" height="794" alt="DelayOPSD results overview" data-zoomable loading="lazy">
+                  </figure>
+                </div>
+                <div id="kim2026delayopsd" class="col-sm-8">
+                  <div class="title">DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies</div>
+                  <div class="author">
+                    Hyeonjae Kim<sup>*</sup>, Jeongsol Kim<sup>*</sup>, Sunwoo Park, Chanyu Moon, <em>Yoojin Oh</em>, and
+                    <span class="more-authors" role="button" tabindex="0" title="click to view 3 more authors" data-authors="Youngjun Jun, Kyumin Choi, Jong Chul Ye">3 more authors</span>
+                  </div>
+                  <div class="periodical"><em>Under review</em>, 2026</div>
+                  <div class="links">
+                    <a href="https://arxiv.org/abs/2611.30534" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">arXiv</a>
+                    <a href="https://github.com/present091/DelayOPSD" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Code</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="row">
+                <div class="col col-sm-2 abbr">
+                  <figure>
+                    <img src="images/publications/teaser_arch_beyond_softmax.png" class="preview z-depth-1 rounded" width="1308" height="703" alt="Beyond Softmax dual-branch sigmoid architecture" data-zoomable loading="lazy">
+                  </figure>
+                </div>
+                <div id="oh2025beyond" class="col-sm-8">
+                  <div class="title">Beyond Softmax: Dual-Branch Sigmoid Architecture for Accurate Class Activation Maps</div>
+                  <div class="author">
+                    <em>Yoojin Oh</em>, and Junhyug Noh
+                  </div>
+                  <div class="periodical"><em>In British Machine Vision Conference (BMVC)</em>, 2025</div>
+                  <div class="links">
+                    <a href="https://bmvc2025.bmva.org/proceedings/416/" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Paper</a>
+                    <a href="https://arxiv.org/abs/2511.05590" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">arXiv</a>
+                    <a href="https://github.com/finallyupper/beyond-softmax" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Code</a>
+                    <a href="beyond-softmax/" class="btn btn-sm z-depth-0" role="button">Website</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="row">
+                <div class="col col-sm-2 abbr">
+                  <figure>
+                    <img src="images/publications/teaser_steeringtta.png" class="preview z-depth-1 rounded" width="4050" height="1681" alt="SteeringTTA method overview" data-zoomable loading="lazy">
+                  </figure>
+                </div>
+                <div id="yu2025steeringtta" class="col-sm-8">
+                  <div class="title">SteeringTTA: Guiding Diffusion Trajectories for Robust Test-Time-Adaptation</div>
+                  <div class="author">
+                    Jihyun Yu, <em>Yoojin Oh</em>, Wonho Bae, and
+                    <span class="more-authors" role="button" tabindex="0" title="click to view 2 more authors" data-authors="Mingyu Kim, Junhyug Noh">2 more authors</span>
+                  </div>
+                  <div class="periodical"><em>In ICML PUT Workshop</em>, 2025</div>
+                  <div class="links">
+                    <a href="https://icml.cc/virtual/2025/48067" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Paper</a>
+                    <a href="https://arxiv.org/abs/2510.14634" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">arXiv</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Social -->
+        <div class="social">
+          <div class="contact-icons">
+            <a href="mailto:yoojin.oh@kaist.ac.kr" title="email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://scholar.google.com/citations?user=wV93bjQAAAAJ&amp;hl=en" title="Google Scholar" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar"></i></a>
+            <a href="https://github.com/finallyupper/" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/yoojin-oh-228991262/?locale=en" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
           </div>
-        </article>
+        </div>
+      </article>
+    </div>
+  </div>
 
-        <article class="paper publication-paper">
-          <a class="paper-teaser" href="https://finallyupper.github.io/beyond-softmax/" aria-label="Open the Beyond Softmax project website">
-            <img src="images/publications/teaser_arch_beyond_softmax.png" width="1308" height="703" loading="lazy" alt="Beyond Softmax dual-branch sigmoid architecture overview">
-          </a>
-          <div class="paper-details">
-            <p class="title"><strong>Beyond Softmax: Dual-Branch Sigmoid Architecture for Accurate Class Activation Maps</strong></p>
-            <p class="authors"><strong><u>Yoojin Oh</u></strong>, Junhyug Noh</p>
-            <p class="venue"><em>BMVC, 2025</em></p>
-            <div class="paper-buttons">
-              <a class="button" href="https://bmvc2025.bmva.org/proceedings/416/" target="_blank" rel="noopener noreferrer">Paper</a>
-              <a class="button" href="https://arxiv.org/abs/2511.05590" target="_blank" rel="noopener noreferrer">Arxiv</a>
-              <a class="button" href="https://finallyupper.github.io/beyond-softmax/">Website</a>
-              <a class="button" href="https://github.com/finallyupper/beyond-softmax" target="_blank" rel="noopener noreferrer">Code</a>
-            </div>
-          </div>
-        </article>
+  <footer class="fixed-bottom" role="contentinfo">
+    <div class="container mt-0">
+      &copy; Copyright 2026 Yoojin Oh. Design based on the <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener noreferrer">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>.
+    </div>
+  </footer>
 
-        <article class="paper publication-paper">
-          <a class="paper-teaser" href="https://arxiv.org/abs/2510.14634" target="_blank" rel="noopener noreferrer" aria-label="Open the SteeringTTA paper on arXiv">
-            <img src="images/publications/teaser_steeringtta.png" width="4050" height="1681" loading="lazy" alt="SteeringTTA diffusion guidance method and qualitative results">
-          </a>
-          <div class="paper-details">
-            <p class="title"><strong>SteeringTTA: Guiding Diffusion Trajectories for Robust Test-Time-Adaptation</strong></p>
-            <p class="authors">Jihyun Yu, <strong><u>Yoojin Oh</u></strong>, Wonho Bae, Mingyu Kim, Junhyug Noh</p>
-            <p class="venue"><em>ICML PUT Workshop, 2025</em></p>
-            <div class="paper-buttons">
-              <a class="button" href="https://icml.cc/virtual/2025/48067" target="_blank" rel="noopener noreferrer">Paper</a>
-              <a class="button" href="https://arxiv.org/abs/2510.14634" target="_blank" rel="noopener noreferrer">Arxiv</a>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <div class="tab-pane" id="papers-all" role="tabpanel" hidden>
-        <article class="paper">
-          <p class="title"><strong>Slot-based Audio-visual Matching for Multi-source Sound Localization</strong></p>
-          <p class="authors">Inho Kim<sup>*</sup>, <strong><u>Yoojin Oh</u><sup>*</sup></strong>, Suha Kwak</p>
-          <p class="venue"><em>Unpublished work</em></p>
-        </article>
-      </div>
-    </section>
-
-    <section class="docs-section" id="education">
-      <h2>Education</h2>
-      <article class="paper education-entry">
-        <p class="title"><strong>Korea Advanced Institute of Science and Technology (KAIST)</strong><time>Mar. 2026 – Feb. 2028</time></p>
-        <p>M.S. in Artificial Intelligence · GPA: 4.3/4.3</p>
-        <p>BISPL @ KAIST AI — BioImaging, Signal Processing, &amp; Machine Learning Lab</p>
-      </article>
-      <article class="paper education-entry">
-        <p class="title"><strong>EPITA: École pour l'informatique et les techniques avancées</strong><time>Jul. 2023</time></p>
-        <p>Artificial Intelligence Summer Program ·  GPA 4.0/4.0</p>
-      </article>
-      <article class="paper education-entry">
-        <p class="title"><strong>Ewha Womans University</strong><time>Mar. 2022 – Feb. 2026</time></p>
-        <p>B.S. in Artificial Intelligence · GPA: 4.23/4.3 · Summa Cum Laude</p>
-      </article>
-    </section>
-
-    <section class="docs-section" id="experience">
-      <h2>Experience</h2>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>M.S. Student</strong><time>Mar. 2026 – Present</time></p>
-        <p><a href="https://bispl-website.github.io/" target="_blank" rel="noopener noreferrer">BISPL, KAIST AI</a> · Advisor: <a href="https://scholar.google.com/citations?user=HNMjoNEAAAAJ">Jong Chul Ye</a></p>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Undergraduate Research Intern</strong><time>Jun. 2025 – Nov. 2025</time></p>
-        <p><a href="https://cvlab.postech.ac.kr/" target="_blank" rel="noopener noreferrer">Computer Vision Lab, POSTECH</a> · Advisor: <a href="https://suhakwak.github.io/" target="_blank" rel="noopener noreferrer">Suha Kwak</a></p>
-        <ul class="detail-list">
-          <li>Self-supervised audio-visual multimodal learning for multi-source sound localization using slot attention.</li>
-          <li>Foundations of vision-language-action (VLA) models.</li>
-        </ul>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Undergraduate Research Intern</strong><time>Mar. 2024 – Jun. 2025</time></p>
-        <p><a href="https://pai.ewha.ac.kr/" target="_blank" rel="noopener noreferrer">Practical AI Lab, Ewha Womans University</a> · Advisor: <a href="https://scholar.google.com/citations?user=VJgEpXEAAAAJ&amp;hl=en">Junhyug Noh</a></p>
-        <ul class="detail-list">
-          <li>Test-time adaptation based on diffusion models for robust learning.</li>
-          <li>Improve class activation maps (CAMs) for weakly supervised object localization.</li>
-        </ul>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Undergraduate Research Intern</strong><time>Nov. 2023 – Feb. 2024</time></p>
-        <p><a href="https://sites.google.com/view/ewha-aisec/" target="_blank" rel="noopener noreferrer">AI Security Lab, Ewha Womans University</a> · Advisor: <a href="https://scholar.google.com/citations?user=dyf7RZMAAAAJ&amp;hl=ko">Seeun Oh</a></p>
-        <ul class="detail-list">
-          <li>Data augmentation for realistic website fingerprinting in self-supervised learning settings.</li>
-        </ul>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Research Intern</strong><time>Jul. 2024 – May 2025</time></p>
-        <p><a href="https://www.spresto.net/" target="_blank" rel="noopener noreferrer">SPRESTO Corp.</a></p>
-        <ul class="detail-list">
-          <li>Development of a spycam detection model to help prevent illegal filming.</li>
-        </ul>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Industry Project</strong><time>Aug. 2023</time></p>
-        <p><a href="https://www.naverz-corp.com/" target="_blank" rel="noopener noreferrer">NAVER Z (ZEPETO)</a></p>
-        <ul class="detail-list">
-          <li>Fine-tune generative models to create virtual objects for ZEPETO, a metaverse platform.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section class="docs-section" id="honors">
-      <h2>Honors &amp; Awards</h2>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Kim Aeda Award</strong><time>Feb. 2026</time></p>
-        <p>Ewha Womans University · Awarded to the graduating student with the best GPA in each college.</p>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>3rd Place, 2024 SPARCS Service Hackathon</strong><time>Feb. 2024</time></p>
-        <p>Korea Advanced Institute of Science and Technology (KAIST)</p>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>1st Place, 2023 College of AI Ideas Competition</strong><time>Dec. 2023</time></p>
-        <p>Ewha Womans University</p>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>National Scholarship for Outstanding Students in Science and Engineering</strong><time>Nov. 2024 – Feb. 2026</time></p>
-        <p>Korea Student Aid Foundation (KOSAF)</p>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Scholarship for Academic Excellence</strong><time>Feb., Aug. &amp; Nov. 2023</time></p>
-        <p>Ewha Womans University · Awarded three times</p>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Song Bok Eun Scholarship</strong><time>Jan. 2024</time></p>
-        <p>Ewha Womans University</p>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Kim Hyun Gon Shin Kyung Soon Scholarship</strong><time>May 2023</time></p>
-        <p>Ewha Womans University</p>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Hwain Chang Lee Scholarship</strong><time>Nov. 2022</time></p>
-        <p>Ewha Womans University</p>
-      </article>
-      <article class="paper timeline-entry">
-        <p class="title"><strong>Kathryne B. Sears Memorial Scholarship</strong><time>Nov. 2022</time></p>
-        <p>Ewha Womans University</p>
-      </article>
-    </section>
-
-    <footer class="footer">
-      <span>Yoojin Oh</span>
-      <span>Design based on <a href="https://web.media.mit.edu/~msaveski/">Martin Saveski</a>'s template</span>
-      <span><a href="https://github.com/finallyupper/">GitHub</a> · <a href="https://scholar.google.com/citations?user=wV93bjQAAAAJ&amp;hl=en">Scholar</a> · <a href="https://www.linkedin.com/in/yoojin-oh-228991262/?locale=en">LinkedIn</a></span>
-    </footer>
-  </main>
-
-  <script>
-    const navbar = document.querySelector('.navbar');
-    const spacer = document.querySelector('.navbar-spacer');
-    const navTop = navbar.offsetTop;
-
-    function updateNavbar() {
-      const docked = window.scrollY > navTop;
-      navbar.classList.toggle('docked', docked);
-      spacer.classList.toggle('visible', docked);
-    }
-
-    window.addEventListener('scroll', updateNavbar, { passive: true });
-    window.addEventListener('resize', updateNavbar);
-
-    document.querySelectorAll('.navbar a').forEach((link) => {
-      link.addEventListener('click', (event) => {
-        event.preventDefault();
-        const target = document.querySelector(link.getAttribute('href'));
-        window.scrollTo({ top: target.offsetTop - 42, behavior: 'smooth' });
-      });
-    });
-
-    const allPapers = document.querySelector('#papers-all');
-    allPapers.innerHTML = document.querySelector('#papers-selected').innerHTML + allPapers.innerHTML;
-
-    document.querySelectorAll('[data-tab]').forEach((button) => {
-      button.addEventListener('click', () => {
-        document.querySelectorAll('[data-tab]').forEach((item) => {
-          const selected = item === button;
-          item.classList.toggle('active', selected);
-          item.setAttribute('aria-selected', selected);
-        });
-        document.querySelectorAll('.tab-pane').forEach((pane) => {
-          const selected = pane.id === button.dataset.tab;
-          pane.classList.toggle('active', selected);
-          pane.hidden = !selected;
-        });
-      });
-    });
-  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
+  <script defer src="assets/js/common.js"></script>
 </body>
 </html>
