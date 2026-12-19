@@ -172,22 +172,20 @@ html[data-theme-setting="light"] #light-toggle-light { display: block; }
 .profile.float-right { margin-left: 1rem; }
 
 @media (min-width: 576px) {
-  .profile { width: 27%; }
+  .profile { width: 35%; }
 }
 
 .profile figure { margin-bottom: 1rem; }
 
 .profile .profile-img {
   overflow: hidden;
+  border-radius: 0.75rem;
 }
 
 .profile .profile-img img {
   display: block;
   width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  transform: scale(1.1);
-  transform-origin: 50% 40%;
+  height: auto;
 }
 
 /* Inline emoji, slightly smaller than the surrounding text */
